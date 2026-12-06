@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy · Align</title>
+    <meta name="description" content="Privacy policy for the Align iOS app from Muse &amp; Machine, LLC.">
+    <meta name="author" content="droxey">
+    <link rel="canonical" href="https://droxey.com/align/privacy">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" href="/static/images/site/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="/static/images/site/favicon-16x16.png" sizes="16x16">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/static/images/site/apple-touch-icon-152x152.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,400italic,700,700italic&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --cerulean-blue: #2c43c8;
+        --persian-blue: #2237a4;
+        --tumbleweed: #dbb180;
+        --ink: #000000;
+        --paper: #f7f1e8;
+        --muted: #3a3a3a;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ink: #f4efe7;
+          --paper: #161513;
+          --muted: #c8c0b4;
+          --cerulean-blue: #8ea0ff;
+          --persian-blue: #b8c3ff;
+          --tumbleweed: #dbb180;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        color-scheme: light dark;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: Lato, system-ui, -apple-system, "Segoe UI", sans-serif;
+        line-height: 1.5;
+        text-align: start;
+      }
+
+      .skip {
+        position: absolute;
+        left: 0.75rem;
+        top: 0.75rem;
+        padding: 0.5rem 0.75rem;
+        background: var(--paper);
+        color: var(--ink);
+        transform: translateY(-200%);
+      }
+
+      .skip:focus {
+        transform: none;
+        z-index: 1;
+      }
+
+      a {
+        color: var(--cerulean-blue);
+      }
+
+      a:hover,
+      a:focus-visible {
+        color: var(--persian-blue);
+      }
+
+      a:focus-visible,
+      .skip:focus-visible {
+        outline: 0.15rem solid var(--cerulean-blue);
+        outline-offset: 0.15rem;
+      }
+
+      .wrap {
+        width: min(60ch, calc(100% - 2.5rem));
+        margin-inline: auto;
+        padding-block: 2rem;
+        padding-left: max(0rem, env(safe-area-inset-left));
+        padding-right: max(0rem, env(safe-area-inset-right));
+        padding-bottom: max(2rem, env(safe-area-inset-bottom));
+      }
+
+      .site {
+        margin: 0 0 1.5rem;
+        font-size: 0.875rem;
+      }
+
+      .app-name {
+        margin: 0;
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0.25rem 0 0.5rem;
+        font-size: clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem);
+        line-height: 1.2;
+        text-wrap: balance;
+      }
+
+      h2 {
+        margin: 1.75rem 0 0.5rem;
+        font-size: 1.25rem;
+        line-height: 1.3;
+        text-wrap: balance;
+      }
+
+      p,
+      li {
+        overflow-wrap: break-word;
+        text-wrap: pretty;
+      }
+
+      .updated,
+      .lede {
+        color: var(--muted);
+      }
+
+      .updated {
+        margin: 0 0 1.25rem;
+        font-size: 0.875rem;
+      }
+
+      ul {
+        margin: 0.5rem 0 1rem;
+        padding-left: 1.25rem;
+      }
+
+      li + li {
+        margin-top: 0.35rem;
+      }
+
+      footer {
+        margin-top: 2.5rem;
+        border-top: 1px solid var(--tumbleweed);
+        padding-top: 1rem;
+        color: var(--muted);
+        font-size: 0.875rem;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#policy">Skip to privacy policy</a>
+    <div class="wrap">
+      <header>
+        <p class="site"><a href="/">droxey.com</a></p>
+        <p class="app-name">Align</p>
+      </header>
+      <main id="policy">
+        <article>
+          <h1>Privacy Policy</h1>
+          <p class="updated">Last updated: <time datetime="2026-12-06">December 6, 2026</time></p>
+          <p class="lede">This policy covers the Align iOS app from Muse &amp; Machine, LLC.</p>
+
+          <h2>The short version</h2>
+          <ul>
+            <li>Align has no accounts. You never sign in.</li>
+            <li>Align does not collect, sell or share your personal data.</li>
+            <li>Align does not track you. It has no ads and no analytics.</li>
+          </ul>
+
+          <h2>What leaves your phone</h2>
+          <p>Align writes each reading with AI. When you ask for a reading, the app sends the names of the three cards you drew to our server. Our server is a Cloudflare Worker. It passes the card names to OpenAI, and OpenAI writes the reading.</p>
+          <p>The request holds only the card names and whether each card is upright or reversed. It holds no name, email, location, photo or device ID.</p>
+          <p>Our server uses your IP address for one minute to stop abuse with a rate limit. It does not save the IP address or the reading. OpenAI handles the card names under its own API data rules. You can read them in the <a href="https://openai.com/policies/api-data-usage-policies">OpenAI API data usage policy</a>.</p>
+
+          <h2>Photos and sharing</h2>
+          <p>Align asks for photo library access only when you share a screenshot of a reading. The screenshot stays on your phone until you choose where to share it. If you share to Instagram Stories, Instagram's own privacy policy covers that post.</p>
+
+          <h2>Children</h2>
+          <p>Align is not made for children under 13. We do not knowingly collect data from anyone.</p>
+
+          <h2>Changes</h2>
+          <p>If this policy changes, we update this page and the date at the top.</p>
+
+          <h2>Contact</h2>
+          <p>Email <a href="mailto:droxey@gmail.com">droxey@gmail.com</a> with any question about this policy.</p>
+        </article>
+      </main>
+      <footer>
+        <p>Align is from Muse &amp; Machine, LLC.</p>
+      </footer>
+    </div>
+  </body>
+</html>
